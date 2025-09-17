@@ -6,9 +6,9 @@ public class App {
 
         }
     public static void main(String[] args) throws Exception {
-       
+       int num = 5;
 
-       for(int u = 0; u<5; u++){
+       for(int u = 0; u<num; u++){
             System.out.print(fibonacci(u)+" ");
        }
         
